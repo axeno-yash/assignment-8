@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Rush</title>
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body class="main">
+    <div class="navbar">
+        <button class="navbar__btn navbar__btn--active" id="navbar__home-btn"><a class="link"
+                href="index.html">Home</a></button>
+        <button class="navbar__btn" id="navbar__leaderboard-btn"><a class="link"
+                href="leaderboard.html">Leaderboard</a></button>
+    </div>
+    <div class="category">
+        <h1 class="category__heading head">Choose a category</h1>
+        <div class="category__list">
+            <button class="category__btn category__btn--0">Sports</button>
+            <button class="category__btn category__btn--1">General Knowledge</button>
+            <button class="category__btn category__btn--2">Movies</button>
+            <button class="category__btn category__btn--3">History</button>
+        </div>
+        <button class="category__start-btn" id="category__start-quiz-btn" disabled>Start Quiz</button>
+        <div class="category__error hidden" id="category__error"></div>
+    </div>
+    <div class="quiz hidden">
+        <div class="quiz__score">Score: <span class="quick__score-span">0</span></div>
+        <h2 class="quiz__question-text"></h2>
+        <div class="quiz__options">
+            <button type="button" class="quiz__option" data-id="0"></button>
+            <button type="button" class="quiz__option" data-id="1"></button>
+            <button type="button" class="quiz__option" data-id="2"></button>
+            <button type="button" class="quiz__option" data-id="3"></button>
+        </div>
+        <button class="quiz__next">Next</button>
+    </div>
+    <div class="name hidden">
+        <h2 class="name__heading head" id="name__heading"></h2>
+        <p class="name__para">Enter your name to save your result:</p>
+        <input type="text" class="name__input" id="name__input" placeholder="Your name">
+        <br>
+        <button class="name__save-btn">Save to Leaderboard</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
