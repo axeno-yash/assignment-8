@@ -10,10 +10,12 @@
 
 <body class="main">
     <div class="navbar">
-        <button class="navbar__btn navbar__btn--active" id="navbar__home-btn"><a class="link"
-                href="index.html">Home</a></button>
-        <button class="navbar__btn" id="navbar__leaderboard-btn"><a class="link"
-                href="leaderboard.html">Leaderboard</a></button>
+        <a href="index.html" class="navbar__btn" id="home-btn">
+            Home
+        </a>
+        <a href="leaderboard.html" class="navbar__btn" id="leaderboard-btn">
+            Leaderboard
+        </a>
     </div>
     <div class="category">
         <h1 class="category__heading head">Choose a category</h1>
@@ -27,6 +29,7 @@
         <div class="category__error hidden" id="category__error"></div>
     </div>
     <div class="quiz hidden">
+        <div class="quiz__ques">Ques: <span class="question-no">0</span></div>
         <div class="quiz__score">Score: <span class="quick__score-span">0</span></div>
         <h2 class="quiz__question-text"></h2>
         <div class="quiz__options">
@@ -35,7 +38,8 @@
             <button type="button" class="quiz__option" data-id="2"></button>
             <button type="button" class="quiz__option" data-id="3"></button>
         </div>
-        <button class="quiz__next">Next</button>
+        <button class="redirect quiz__prev">Prev</button>
+        <button class="redirect quiz__next">Next</button>
     </div>
     <div class="name hidden">
         <h2 class="name__heading head" id="name__heading"></h2>
@@ -44,7 +48,7 @@
         <br>
         <button class="name__save-btn">Save to Leaderboard</button>
     </div>
-    <script src="./js/index.js"></script>
+    <script type="module" src="./js/main.js"></script>
 </body>
 
 </html>

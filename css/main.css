@@ -148,7 +148,7 @@
   background-color: #c62828;
   color: #fff;
 }
-.main .quiz .quiz__next {
+.main .quiz .redirect {
   padding: 10px 30px;
   border: 1px solid #222;
   border-radius: 5px;
@@ -157,7 +157,7 @@
   cursor: pointer;
   transition: 0.2s ease;
 }
-.main .quiz .quiz__next:hover {
+.main .quiz .redirect:hover {
   background-color: #fff;
   color: #222;
 }

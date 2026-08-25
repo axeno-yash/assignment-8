@@ -8,14 +8,22 @@
     <link rel="stylesheet" href="./css/main.css">
 </head>
 
-<body>
+<body class="main">
+    <div class="navbar">
+        <a href="index.html" class="navbar__btn" id="home-btn">
+            Home
+        </a>
+        <a href="leaderboard.html" class="navbar__btn" id="leaderboard-btn">
+            Leaderboard
+        </a>
+    </div>
     <section class="leaderboard-page">
         <section class="leaderboard">
             <h1 class="leaderboard__heading head">Leaderboard</h1>
             <ol class="leaderboard__list"></ol>
         </section>
     </section>
-    <script src="./js/leaderboard.js"></script>
+    <script type="module" src="./js/main.js"></script>
 </body>
 
 </html>
